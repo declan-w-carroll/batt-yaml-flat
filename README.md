@@ -1,0 +1,1 @@
+Flattens YAML battery telemetry anchors read over a unix socket into a minimal ASCII charge chart, with -n for dry-run validation.
