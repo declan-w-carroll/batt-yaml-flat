@@ -1,0 +1,9 @@
+# declan-w-carroll/batt-yaml-flat
+.vscode/
+.cache/
+.pytest_cache/
+*.swp
+tmp/
+dist/
+.obsidian/workspace.json
+.DS_Store
